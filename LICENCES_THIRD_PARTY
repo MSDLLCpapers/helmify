@@ -1,0 +1,23 @@
+--------------------------------------------------
+Third party dependencies listed by License type
+[Format: Name Version License URL]
+--------------------------------------------------
+
+ Name             Version     License                                              URL
+ python           3.11        PSF License                                          https://docs.python.org/3/license.html
+ numpy            Unpinned    BSD License                                          https://numpy.org
+ pandas           Unpinned    BSD License                                          https://pandas.pydata.org
+ requests         Unpinned    Apache Software License                              https://requests.readthedocs.io
+ fastapi          0.90.0      MIT License                                          https://github.com/fastapi/fastapi
+ uvicorn          Unpinned    BSD License                                          https://github.com/encode/uvicorn
+ gunicorn         Unpinned    MIT License                                          http://gunicorn.org
+ markupsafe       2.0.1       BSD License                                          https://pypi.org/project/MarkupSafe/
+ mangum           Unpinned    MIT License                                          https://github.com/jordaneremieff/mangum
+ tqdm             Unpinned    MIT License                                          https://github.com/tqdm/tqdm
+ boto3            Unpinned    Apache Software License 2.0                          https://github.com/boto/boto3
+ botocore         Unpinned    Apache Software License 2.0                          https://github.com/boto/botocore
+ python-dotenv    Unpinned    BSD License                                          https://github.com/theskumar/python-dotenv
+ openai           Unpinned    MIT License                                          https://github.com/openai/openai-python
+ tenacity         Unpinned    Apache Software License 2.0                          https://github.com/jd/tenacity
+ rdkit            Unpinned    BSD 3-Clause License                                 https://www.rdkit.org
+ openeye-toolkits Unpinned    Proprietary / Commercial (OpenEye License Agreement) https://www.eyesopen.com/licensing
